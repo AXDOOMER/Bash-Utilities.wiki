@@ -1,6 +1,6 @@
 #### GIT CLONE BRANCH
 
-git clone <address> -b <branch>
+git clone "address" -b "branch"
 
 #### RESET TWO COMMITS BEHIND
 
