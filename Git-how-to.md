@@ -12,7 +12,7 @@ git push --force
 
 #### ADD FILE FOR COMMIT
 
-git add filename
+git add "filename"
 
 #### ADD EVERY MODIFIED FILE FOR COMMIT
 
@@ -22,4 +22,10 @@ git commit -am "My head line"
 
 git commit -m "My head line" -m "My content line."
 
+#### ADD ONLY A CHUCK OF A FILE FOR COMMIT
 
+git add --patch "filename"
+
+#### SEE CHANGES ADDED FOR COMMIT
+
+git diff --cached
