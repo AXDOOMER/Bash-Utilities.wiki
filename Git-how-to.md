@@ -29,3 +29,10 @@ git add --patch "filename"
 #### SEE CHANGES ADDED FOR COMMIT
 
 git diff --cached
+
+#### AVOID "MERGE BRANCH MASTER" COMMITS WHEN PULLING CHANGES
+
+git fetch origin master
+
+git rebase origin master
+
