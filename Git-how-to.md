@@ -2,6 +2,10 @@
 
 git clone "address" -b "branch"
 
+#### RESET ONE COMMIT BEHIND
+
+git reset HEAD~
+
 #### RESET TWO COMMITS BEHIND
 
 git reset --hard HEAD~2
@@ -29,6 +33,10 @@ git add --patch "filename"
 #### SEE CHANGES ADDED FOR COMMIT
 
 git diff --cached
+
+#### REVERT UNCOMMITTED CHANGES
+
+git checkout .
 
 #### AVOID "MERGE BRANCH MASTER" COMMITS WHEN PULLING CHANGES
 
