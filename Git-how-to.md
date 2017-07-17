@@ -34,9 +34,9 @@ git add --patch "filename"
 
 git diff --cached
 
-#### REVERT UNCOMMITTED CHANGES
+#### FORGET UNCOMMITTED CHANGES
 
-git checkout .
+git stash -u
 
 #### AVOID "MERGE BRANCH MASTER" COMMITS WHEN PULLING CHANGES
 
