@@ -44,3 +44,10 @@ git fetch origin master
 
 git rebase origin master
 
+#### See changes that were already added
+
+git diff --staged
+
+#### Add some changes rather than every changes
+
+git add -p
