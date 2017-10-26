@@ -51,3 +51,15 @@ git diff --staged
 #### Add some changes rather than every changes
 
 git add -p
+
+#### Remove changes from file
+
+git checkout filename
+
+#### Change current branch
+
+git checkout branch
+
+#### Merge branch into the current branch
+
+git merge branch
