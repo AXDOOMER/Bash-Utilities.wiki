@@ -4,6 +4,7 @@ Welcome to the Bash-Utilities wiki!
 * [[One-liners|One-liners]]
 * [[Network file transfer|Network-file-transfer]]
 * [[Using nmap|nmap]]
+* [[Sending music through RS-232|serial-music]]
 
 #### To find if a program is installed
 
