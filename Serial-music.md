@@ -16,3 +16,4 @@ On the other machine, convert the audio file to a lower bitrate that the serial 
 ```
 cat musicfile.mp3 | ffmpeg -i pipe: -map 0:a:0 -b:a 80k -f mp3 - > /dev/ttyUSB0
 ```
+Making the audio stream mono with `-ac 1` can improve the quality. 
