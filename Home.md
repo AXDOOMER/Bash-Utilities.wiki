@@ -5,6 +5,7 @@ Welcome to the Bash-Utilities wiki!
 * [[Network file transfer|Network-file-transfer]]
 * [[Using nmap|nmap]]
 * [[Sending music through RS-232|serial-music]]
+* [[Configure Debian|configure-debian]]
 
 #### To find if a program is installed
 
