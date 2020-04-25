@@ -19,7 +19,7 @@ apt install -y gnome-system-monitor gnome-disk-utility baobab vlc mpv ffmpeg
 # remove unwanted packagse
 apt remove -y exfalso parole quodlibet
 
-# add user to sudo group
+# add user 'ax' to sudo group
 /usr/sbin/usermod -a -G sudo ax
 
 # add sbin to path
